@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: auto; padding: 1.5rem clamp(1.2rem, 5vw, 4rem); max-width: 68rem; color: #162e32; background: #f8f8f3; font: 1rem/1.85 system-ui, sans-serif; }
+header { border-top: .38rem solid #245e60; padding: .8rem 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.brand { color: inherit; font: bold 1.35rem serif; text-decoration: none; }
+header span, footer { font-size: .9rem; }
+nav { display: flex; gap: .25rem 1.4rem; flex-wrap: wrap; border-block: 1px solid #a5b8b5; padding: .55rem 0; }
+a { color: #145b60; text-underline-offset: .22em; }
+nav a { padding: .15rem 0; }
+nav a[aria-current="page"] { font-weight: bold; }
+main { max-width: 49rem; padding-bottom: 2rem; }
+h1 { margin: 3rem 0 .5rem; font: bold clamp(2rem, 6vw, 4rem)/1.35 serif; }
+h2 { margin: 2.2rem 0 .35rem; border-top: 1px solid #a5b8b5; padding-top: .9rem; font: bold 1.4rem/1.5 serif; }
+h2 small { font: normal 1rem system-ui, sans-serif; }
+p { margin: .6rem 0 1rem; overflow-wrap: anywhere; }
+.subtitle { margin-top: 0; color: #40595a; }
+.lead { font-size: 1.25rem; }
+footer { border-top: 1px solid #a5b8b5; padding: 1rem 0; }
